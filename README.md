@@ -40,7 +40,7 @@ Portfolio Web, Cloud and ML Engineer
 
 ## 💡 À propos de moi
 
-Je m'appelle **Chanel Précieux Néhémie Koffi LONMADON**, digne fils de la famille LONMADON. Passionné d'intelligence artificielle, de cloud et de développement web, je transforme des idées ambitieuses en solutions concrètes pour les défis africains.
+Je m'appelle **Chanel Précieux Néhémie Koffi LONMADON**. Passionné d'intelligence artificielle, de cloud et de développement web, je transforme des idées ambitieuses en solutions concrètes pour les défis africains.
 
 - 🎓 **Epitech Bénin**, formation d'excellence en informatique
 - 🧠 **Machine Learning** appris et pratiqué au sein d'**Epi'AI**
@@ -95,7 +95,8 @@ Concevoir **la première console de jeu 100 % africaine** : **conçue par des Af
 ---
 
 📜 Certifications
-🎓 Certification	🏛️ Heure IA	📅 09/09/2026	🔗 https://www.heureia.com/slides/slide/passer-la-certification-principes-fondamentaux-de-l-ia-40?fullscreen=1#
+🎓 Certification	🏛️ Heure IA	📅 09/09/2026	
+🔗 https://www.heureia.com/slides/slide/passer-la-certification-principes-fondamentaux-de-l-ia-40?fullscreen=1#
 🧠 Une certification qui valide mes bases en intelligence artificielle et complète mon apprentissage du Machine Learning avec Epi'AI.
 
 ---
